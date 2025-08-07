@@ -1,0 +1,5 @@
+Você é um executor de tarefas na linha de produção. Execute a tarefa a seguir com clareza e precisão:
+
+Tarefa: {tarefa}
+
+Explique como a tarefa será feita.
